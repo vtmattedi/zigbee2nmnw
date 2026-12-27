@@ -59,3 +59,7 @@ g++ -std=c++17 -Wall -Wextra -Imain -isystem ArduinoJson/src test/devices_test.c
   - `ZIGBEE REMOVE <address>` unpairs it; do it while the board is connected
 - Early samples had 4 MB of flash instead of 8. `partitions.csv` needs 8: check first with `esptool flash-id`.
 - Zigbee is on channel 25, clear of ESP-NOW up to Wi-Fi channel 10 or so. Changing it later means pairing everything again.
+
+## License
+
+Licensed under the GNU Affero General Public License, Version 3. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party dependencies retain their respective licenses.
