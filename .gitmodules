@@ -1,0 +1,4 @@
+[submodule "components/nightmarenetwork/src-repo"]
+	path = components/nightmarenetwork/src-repo
+	url = https://github.com/vtmattedi/NightMareNetwork.git
+	branch = main

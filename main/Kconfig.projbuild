@@ -1,0 +1,11 @@
+menu "zigbee2nmnw"
+
+    config Z2N_ZIGBEE_CHANNEL
+        int "Zigbee channel"
+        range 11 26
+        default 25
+        help
+            25 (2475 MHz) stays clear of Wi-Fi channel 9, which the house and
+            ESP-NOW use. Changing it later means pairing every device again.
+
+endmenu

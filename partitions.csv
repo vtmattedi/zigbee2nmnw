@@ -1,0 +1,10 @@
+# Name,     Type, SubType, Offset,   Size,     Flags
+# 8 MB flash. zb_store keeps the Zigbee network and pairings; rcp_fw holds the
+# H2's radio firmware, which the S3 flashes when it differs.
+nvs,        data, nvs,     0x9000,   0x6000,
+phy_init,   data, phy,     0xf000,   0x1000,
+otadata,    data, ota,     0x10000,  0x2000,
+zb_store,   data, nvs,     0x12000,  0xE000,
+ota_0,      app,  ota_0,   0x20000,  0x300000,
+ota_1,      app,  ota_1,   0x320000, 0x300000,
+rcp_fw,     data, spiffs,  0x620000, 0xA0000,
